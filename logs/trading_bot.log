@@ -1,0 +1,191 @@
+2026-07-15T11:04:28+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T11:04:57+0530 | INFO | trading_bot | Order cancelled by user
+2026-07-15T13:48:10+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T13:48:10+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T13:48:10+0530 | ERROR | trading_bot | Order operation failed | error=BinanceFuturesClient.place_order() got an unexpected keyword argument 'symbol'
+Traceback (most recent call last):
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\cli.py", line 326, in main
+    result = order_service.place(
+        symbol=args.symbol,
+    ...<3 lines>...
+        price=args.price,
+    )
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\orders.py", line 34, in place
+    response = self.client.place_order(** api_params)
+TypeError: BinanceFuturesClient.place_order() got an unexpected keyword argument 'symbol'
+2026-07-15T13:49:15+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T13:49:15+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T13:49:15+0530 | INFO | trading_bot | API request | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT', 'timestamp': 1784103555058, 'recvWindow': 5000}
+2026-07-15T13:49:15+0530 | INFO | trading_bot | API response | HTTP 401 | body={"code":-2014,"msg":"API-key format invalid."}
+2026-07-15T13:49:15+0530 | ERROR | trading_bot | Order operation failed | error=Binance API error (HTTP 401, code -2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\cli.py", line 326, in main
+    result = order_service.place(
+        symbol=args.symbol,
+    ...<3 lines>...
+        price=args.price,
+    )
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\orders.py", line 34, in place
+    response = self.client.place_order(** api_params)
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\client.py", line 87, in place_order
+    return self._signed_request(
+           ~~~~~~~~~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+        "/fapi/v1/order",
+        ^^^^^^^^^^^^^^^^^
+        params,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\client.py", line 73, in _signed_request
+    raise BinanceAPIError(
+    ...<3 lines>...
+    )
+bots.exceptions.BinanceAPIError: Binance API error (HTTP 401, code -2014): API-key format invalid.
+2026-07-15T13:50:03+0530 | ERROR | trading_bot | CLI operation failed | error=BINANCE_API_KEY is still set to the placeholder value. Replace it with your real Binance Testnet credentials.
+2026-07-15T13:54:03+0530 | ERROR | trading_bot | CLI operation failed | error=BINANCE_API_KEY is still set to the placeholder value. Replace it with your real Binance Testnet credentials.
+2026-07-15T13:56:46+0530 | ERROR | trading_bot | CLI operation failed | error=BINANCE_API_KEY is still set to the placeholder value. Replace it with your real Binance Testnet credentials.
+2026-07-15T13:57:16+0530 | ERROR | trading_bot | CLI operation failed | error=BINANCE_API_KEY is still set to the placeholder value. Replace it with your real Binance Testnet credentials.
+2026-07-15T13:57:31+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T13:57:31+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T13:57:31+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T13:57:31+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T13:57:54+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T13:57:54+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T13:57:54+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T13:57:54+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T13:58:07+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T13:58:07+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T13:58:07+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T13:58:07+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T13:58:38+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T13:58:38+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T13:58:38+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T13:58:38+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T14:01:58+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:01:58+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:01:58+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T14:01:58+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T14:02:15+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:02:15+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:02:15+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T14:02:15+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T14:02:48+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:02:48+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:02:48+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T14:02:48+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T14:05:10+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:05:10+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:05:10+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T14:05:10+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T14:07:20+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:07:20+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:07:20+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T14:07:20+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T14:07:58+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:07:58+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:07:58+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T14:07:58+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T14:10:17+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:10:17+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:10:17+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T14:10:17+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T14:10:23+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:10:23+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:10:23+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T14:10:23+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T14:23:43+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:23:43+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:23:43+0530 | INFO | trading_bot | API request | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT', 'timestamp': 1784105623237, 'recvWindow': 5000}
+2026-07-15T14:23:43+0530 | INFO | trading_bot | API response | HTTP 401 | body={"code":-2014,"msg":"API-key format invalid."}
+2026-07-15T14:23:43+0530 | ERROR | trading_bot | Order operation failed | error=Unable to submit order: Binance API error (HTTP 401, code -2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\orders.py", line 36, in place
+    response = self.client.place_order(**api_params)
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\client.py", line 103, in place_order
+    return self._signed_request(
+           ~~~~~~~~~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+        "/fapi/v1/order",
+        ^^^^^^^^^^^^^^^^^
+        params,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\client.py", line 75, in _signed_request
+    raise BinanceAPIError(
+    ...<3 lines>...
+    )
+bots.exceptions.BinanceAPIError: Binance API error (HTTP 401, code -2014): API-key format invalid.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\cli.py", line 335, in main
+    result = order_service.place(
+        symbol=args.symbol,
+    ...<3 lines>...
+        price=args.price,
+    )
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\orders.py", line 38, in place
+    raise OrderSubmissionError(
+        f"Unable to submit order: {exc}"
+    ) from exc
+bots.exceptions.OrderSubmissionError: Unable to submit order: Binance API error (HTTP 401, code -2014): API-key format invalid.
+2026-07-15T14:25:28+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:25:28+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:25:28+0530 | INFO | trading_bot | API request | POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT', 'timestamp': 1784105728055, 'recvWindow': 5000}
+2026-07-15T14:25:28+0530 | INFO | trading_bot | API response | HTTP 401 | body={"code":-2014,"msg":"API-key format invalid."}
+2026-07-15T14:25:28+0530 | ERROR | trading_bot | Order operation failed | error=Unable to submit order: Binance API error (HTTP 401, code -2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\orders.py", line 36, in place
+    response = self.client.place_order(**api_params)
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\client.py", line 103, in place_order
+    return self._signed_request(
+           ~~~~~~~~~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+        "/fapi/v1/order",
+        ^^^^^^^^^^^^^^^^^
+        params,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\client.py", line 75, in _signed_request
+    raise BinanceAPIError(
+    ...<3 lines>...
+    )
+bots.exceptions.BinanceAPIError: Binance API error (HTTP 401, code -2014): API-key format invalid.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\cli.py", line 335, in main
+    result = order_service.place(
+        symbol=args.symbol,
+    ...<3 lines>...
+        price=args.price,
+    )
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\orders.py", line 38, in place
+    raise OrderSubmissionError(
+        f"Unable to submit order: {exc}"
+    ) from exc
+bots.exceptions.OrderSubmissionError: Unable to submit order: Binance API error (HTTP 401, code -2014): API-key format invalid.
+2026-07-15T14:28:33+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:28:33+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:28:33+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T14:28:33+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T14:29:03+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:29:03+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:29:03+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T14:29:03+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T14:29:22+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:29:22+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:29:22+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T14:29:22+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET
+2026-07-15T14:31:42+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T14:31:42+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T14:31:42+0530 | INFO | trading_bot | Mock mode enabled | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT'}
+2026-07-15T14:31:42+0530 | INFO | trading_bot | Order completed | orderId=mock-order-id | status=MOCK | symbol=BTCUSDT | side=BUY | type=MARKET

@@ -1,0 +1,25 @@
+Binance Futures Testnet Trading Bot - How to Run
+================================================
+
+1. Open the project folder:
+   C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot
+
+2. Run the bot using the virtual environment:
+   .\Bot\Scripts\python.exe -m bots.cli --symbol BTCUSDT --side BUY --type MARKET --quantity 0.002 --yes
+
+3. Current status:
+   - The project is configured to run in mock mode.
+   - No real Binance API keys are required for the current run.
+
+4. If you want to use real Binance Testnet orders later:
+   - Update the values in .env:
+     BINANCE_API_KEY=your_real_testnet_key
+     BINANCE_API_SECRET=your_real_testnet_secret
+     BINANCE_BASE_URL=https://testnet.binancefuture.com
+
+5. Main entry point:
+   bots/cli.py
+
+6. Notes:
+   - This project is a CLI-based Binance Futures Testnet bot.
+   - The mock mode simulates order submission locally.

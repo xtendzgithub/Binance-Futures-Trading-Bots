@@ -1,0 +1,15 @@
+2026-07-15T11:05:15+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T11:05:21+0530 | INFO | trading_bot | Order cancelled by user
+2026-07-15T11:05:33+0530 | INFO | trading_bot | Order prepared | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-07-15T11:05:35+0530 | INFO | trading_bot | Submitting order to Binance Futures Testnet
+2026-07-15T11:05:35+0530 | ERROR | trading_bot | Order operation failed | error=BinanceFuturesClient.place_order() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\cli.py", line 326, in main
+    result = order_service.place(
+        symbol=args.symbol,
+    ...<3 lines>...
+        price=args.price,
+    )
+  File "C:\Users\harsh\Downloads\Binance Futures Testnet Trading Bot\bots\orders.py", line 34, in place
+    response = self.client.place_order(api_params)
+TypeError: BinanceFuturesClient.place_order() takes 1 positional argument but 2 were given
